@@ -14,8 +14,8 @@ import os
 # the sugars, and sifted fines cannot keep steeping in the bottle.
 RECIPE = (
     "Sift fines first: 120g coarse sea-salt coffee+600g cold water (1:5); "
-    "stir 10s, seal jar 16h at 20C. Mesh, then paper, never squeeze. "
-    "Dilute 1:2 on ice—dust left in steeps bitter."
+    "stir 10s, seal jar 16h at 20C. Mesh, then rinsed paper, never squeeze. "
+    "Dilute 1:2 on ice—dust steeps bitter."
 )
 
 
