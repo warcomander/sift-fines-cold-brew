@@ -13,9 +13,9 @@ import os
 # sealed at 20C is the sweet spot before bitter compounds outrun
 # the sugars, and sifted fines cannot keep steeping in the bottle.
 RECIPE = (
-    "120g coarse sea-salt coffee+600g cold water (1:5); stir 10s, "
-    "seal jar 16h at 20C. Mesh, then paper, never squeeze. "
-    "Dilute 1:2 on ice. Secret: sift fines first—dust steeps bitter."
+    "Sift fines first: 120g coarse sea-salt coffee+600g cold water (1:5); "
+    "stir 10s, seal jar 16h at 20C. Mesh, then paper, never squeeze. "
+    "Dilute 1:2 on ice—dust left in steeps bitter."
 )
 
 
